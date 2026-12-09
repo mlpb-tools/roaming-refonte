@@ -1467,35 +1467,35 @@
     },
     "reperer-v61-q016": {
       "type": "choice",
-      "label": "Quels éléments de l’entretien individuel formaliser dans Mon Boarding Pass pour assurer la continuité de l’accompagnement ?",
+      "label": "Un jeune n’a jamais envisagé de mobilité internationale. Quelle intervention du conseiller est adaptée lors de l’entretien de repérage ?",
       "statement": "<div style=\"font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;\"><div data-rv=\"v72-defi\" style=\"display:inline-block;margin:6px 0 0;padding:6px 12px;border-radius:999px;background:#2897D5;color:#171718;font-weight:900;font-size:12px;letter-spacing:.12em;\">DÉFI FINAL · BADGE REPÉRER</div></div><img src=\"assets/rv86_defi_reperer_4jeunes.jpg\" alt=\"Léo, Sarah, Kevin et Samir, chacun sur son chemin vers un objectif.\" style=\"display:block;width:auto;max-width:100%;max-height:420px;height:auto;border-radius:14px;margin:0 auto 14px;\">",
       "score": 1,
       "responses": [
         {
-          "label": "Le dispositif retenu et l’opérateur à contacter.",
+          "label": "L’orienter immédiatement vers un dispositif pour susciter son intérêt.",
           "value": "A",
-          "feedback": "Trop tôt : Mon Boarding Pass s’utilise sans orienter prématurément vers un dispositif."
+          "feedback": "Une orientation immédiate présuppose une piste de mobilité qui n’a pas encore été explorée."
         },
         {
-          "label": "Ses motivations, objectifs, ressources, besoins d’appui et la prochaine étape.",
+          "label": "Lui présenter la mobilité comme une possibilité dans son parcours et explorer son intérêt, sans exiger de projet de départ immédiat.",
           "value": "B",
-          "feedback": "Oui. Le support se reprend ensuite à chaque étape utile, notamment dans PRÉPARER et SUIVRE."
+          "feedback": "Oui. Le conseiller élargit les possibilités du jeune et respecte son choix ainsi que son rythme."
         },
         {
-          "label": "Le budget détaillé du séjour.",
+          "label": "Reporter toute évocation de la mobilité jusqu’à la définition de son projet professionnel.",
           "value": "C",
-          "feedback": "Le budget se travaille dans PRÉPARER, avec « Synthèse de mon budget »."
+          "feedback": "La mobilité peut contribuer à l’émergence du projet professionnel ; il n’est pas nécessaire d’attendre sa définition."
         },
         {
-          "label": "Un avis : jeune prêt ou pas prêt à partir.",
+          "label": "Vérifier d’abord son degré d’autonomie pour décider s’il peut accéder à une mobilité.",
           "value": "D",
-          "feedback": "Le repérage n’est pas une étape de sélection."
+          "feedback": "L’autonomie permet d’adapter l’accompagnement, mais ne constitue pas un critère de sélection lors du repérage."
         }
       ],
       "correctResponse": [
         "B"
       ],
-      "feedback": "<p>Mon Boarding Pass garde une trace des éléments de l’entretien de repérage utiles au projet : motivations, objectifs, ressources, besoins d’appui et prochaine étape. Le référent de parcours le reprend avec le jeune au point d’étape suivant.</p>"
+      "feedback": "<p>Lorsque le jeune n’a pas envisagé de mobilité, le conseiller peut lui faire découvrir cette possibilité à un moment pertinent de son accompagnement. Il explore son intérêt sans imposer de départ et convient avec lui des suites éventuelles.</p>"
     },
     "preparer-v60-q002": {
       "type": "swipe",
@@ -3738,30 +3738,30 @@
     },
     "reperer-v92-essentiels-q01": {
       "type": "choice",
-      "label": "À quoi sert Mon Boarding Pass dans l’entretien de repérage et la co-construction du parcours de mobilité ?",
+      "label": "Quel est l’objectif principal de l’entretien de repérage d’une mobilité internationale ?",
       "score": 1,
       "statement": "",
       "responses": [
         {
-          "label": "Instruire les conditions d’éligibilité au dispositif retenu",
+          "label": "Vérifier les conditions d’éligibilité du jeune aux dispositifs de mobilité.",
           "value": "B",
-          "feedback": "À distinguer : Mon Boarding Pass est un support évolutif de l’accompagnement individuel. Il permet de capitaliser les éléments de l’entretien et de convenir d’une prochaine étape avec le jeune, sans se substituer au dossier de candidature."
+          "feedback": "L’instruction de l’éligibilité intervient lorsque la piste de mobilité est suffisamment précisée."
         },
         {
-          "label": "Formaliser les engagements administratifs du départ",
+          "label": "Définir les démarches administratives et financières nécessaires au départ.",
           "value": "C",
-          "feedback": "À distinguer : Mon Boarding Pass est un support évolutif de l’accompagnement individuel. Il permet de capitaliser les éléments de l’entretien et de convenir d’une prochaine étape avec le jeune, sans se substituer au dossier de candidature."
+          "feedback": "La sécurisation administrative et financière relève de la préparation du départ."
         },
         {
-          "label": "Formaliser motivations, objectifs, ressources, besoins d’appui et prochaine étape",
+          "label": "Explorer les motivations, les ressources et les besoins d’appui du jeune pour identifier une piste de mobilité pertinente dans son parcours d’insertion.",
           "value": "A",
-          "feedback": "Repère métier : Mon Boarding Pass est un support évolutif de l’accompagnement individuel. Il permet de capitaliser les éléments de l’entretien et de convenir d’une prochaine étape avec le jeune, sans se substituer au dossier de candidature."
+          "feedback": "Repère métier : le repérage permet d’apprécier la pertinence d’une mobilité au regard de la situation globale du jeune, sans présumer du dispositif à mobiliser."
         }
       ],
       "correctResponse": [
         "A"
       ],
-      "feedback": "<p>Mon Boarding Pass est un support évolutif de l’accompagnement individuel. Il permet de capitaliser les éléments de l’entretien et de convenir d’une prochaine étape avec le jeune, sans se substituer au dossier de candidature.</p>"
+      "feedback": "<p>L’entretien de repérage vise à explorer les motivations, les ressources et les besoins d’accompagnement du jeune afin d’identifier une piste pertinente pour son parcours d’insertion. L’instruction de l’éligibilité et la sécurisation du départ interviennent ensuite.</p>"
     },
     "reperer-v92-essentiels-q02": {
       "type": "choice",
